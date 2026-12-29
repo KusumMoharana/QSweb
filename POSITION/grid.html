@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            background-color:black ;
+        }
+        .parent{
+            width: 100%;
+            height: 100%;
+            position: absolute;
+            display: grid;
+            grid-template-columns:100px 100px 20% 20% 2fr 2fr;
+            grid-template-rows:50px 100px 20% 20% 3fr 3fr;
+            gap: 10px 20px;
+           
+        }
+
+        .child1{
+            font-weight: bold;
+            color: bisque;
+            text-align: center;
+            justify-content: center;
+            align-content: center;
+            background-color: white;
+            grid-area: 1/1/2/-1;
+            border-radius: 20px;
+            background-image: radial-gradient(ellipse at top , #5427a8,#d24b88,#5738d1,#278ce5);
+            
+            
+        }
+        
+        .child2{
+            background-color: khaki;
+            grid-area: 2/4/5/1;
+            border-radius: 20px;
+            background-image: url(VWbzpjv.jpg);
+            background-size: cover;
+        }
+
+        .child3{
+            background-color: pink;
+            background-position: center;
+            grid-area: 2/4/3/6;
+            border-radius: 20px;
+            background-size: cover;
+            background-image: url("./imgi_120_ai-generated-artistic-style-rose-bouquet-flower-bouquet-no-background-perfect-for-print-on-demand-merchandise-ai-generative-png.png");
+            }
+
+        .child4{
+            background-color: khaki;
+            grid-area: 2/6/5/-1;
+            border-radius: 20px;
+            
+            background-image: url(./cf0a70046e30755e8ec4f43895ac2b67.jpg);
+            background-position: center;
+            background-size: cover;
+            }
+
+        .child5{
+            background-color: khaki;
+            grid-area: 3/4/4/5;
+            border-radius: 20px;
+            background-size: cover;
+            background-image: url(./OIP.webp);
+           }
+
+        .child8{
+            background-color: khaki;
+            grid-area: 3/5/4/6;
+            border-radius: 20px;
+            background-size: cover;
+            background-position: center;
+            background-image: url(./OIP\ \(1\).webp);
+        }
+
+        .child6{
+            background-color: pink;
+            grid-area: 4/4/4/6;
+            border-radius: 20px;
+            background-size: cover;
+            background-image: url("./imgi_120_ai-generated-artistic-style-rose-bouquet-flower-bouquet-no-background-perfect-for-print-on-demand-merchandise-ai-generative-png.png");
+            background-position: center;
+            }
+
+        .child7{
+            background-color: khaki;
+            grid-area: 5/1/-1/-1;
+            border-radius: 20px;
+            background-position: center;
+            background-size: cover;
+            background-image: url(./de8bud4-3c606e39-4a6b-46b4-82e0-054bbdd58a61.jpg);
+        }
+        
+
+        
+    </style>
+    </head>
+    
+    <body>
+        <div class="parent">
+            <div class="child1">PHOTO GALLERY</div>
+            <div class="child2"></div>
+            <div class="child3"></div>
+            <div class="child4"></div>
+            <div class="child5"></div>
+            <div class="child6"></div>
+            <div class="child7"></div>
+            <div class="child8"></div>
+        </div>
+    </body>
+</html>
